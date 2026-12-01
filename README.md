@@ -1,1 +1,0 @@
-# Daratana-madrasa
